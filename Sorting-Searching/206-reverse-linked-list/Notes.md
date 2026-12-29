@@ -1,1 +1,0 @@
-<h2>reverse-linked-list Notes</h2><hr>[ Countdown 15m, actual time taken: 16m 49s ]
